@@ -1,10 +1,11 @@
 {
  "fecha": "2027-09-30",
  "dia": "jue 30 sep",
- "fase": "CORTE FINAL",
+ "estado": "plan",
+ "fase": "PUENTE",
  "semana": null,
- "rutina": "🥥 SHOULDER · 6:00–7:45",
- "cafe": "5:15",
+ "rutina": "🛋️ Descanso",
+ "cafe": null,
  "pre": null,
  "ventana": {
   "abre": "8:30",
@@ -15,30 +16,30 @@
   {
    "nombre": "C1",
    "hora": "8:30",
-   "kcal": 561,
-   "p": 61
+   "kcal": 599,
+   "p": 62
   },
   {
    "nombre": "C2",
    "hora": "12:00",
-   "kcal": 620,
+   "kcal": 645,
    "p": 61
   },
   {
    "nombre": "C3",
    "hora": "15:30",
-   "kcal": 664,
+   "kcal": 682,
    "p": 64
   }
  ],
- "kcal": 1835,
+ "kcal": 1960,
  "p": 185,
- "c": 150,
- "g": 55,
+ "c": 170,
+ "g": 60,
  "agua_l": 3.8,
- "linea1": "CORTE FINAL · JUE 30 sep",
- "linea2": "🥥 SHOULDER · 6:00–7:45",
- "linea3": "☕ 5:15 · 🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
- "linea4": "1,835 kcal · P 185 · 💧 3.8 L",
+ "linea1": "PUENTE · JUE 30 sep",
+ "linea2": "🛋️ Descanso",
+ "linea3": "🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
+ "linea4": "1,960 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

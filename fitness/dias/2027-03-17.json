@@ -1,9 +1,10 @@
 {
  "fecha": "2027-03-17",
  "dia": "mié 17 mar",
+ "estado": "plan",
  "fase": "FORGE",
- "semana": 18,
- "rutina": "🥩 LEG PUSH + 🍗 LEG PULL · 6:00–8:00",
+ "semana": 11,
+ "rutina": "Leg Push + Leg Pull · 6:00–8:00",
  "cafe": "5:15",
  "pre": "5:30",
  "ventana": {
@@ -15,36 +16,36 @@
   {
    "nombre": "Pre",
    "hora": "5:30",
-   "kcal": 241,
-   "p": 28
+   "kcal": 123,
+   "p": 27
   },
   {
    "nombre": "C1",
    "hora": "8:45",
-   "kcal": 375,
-   "p": 32
+   "kcal": 807,
+   "p": 45
   },
   {
    "nombre": "C2",
    "hora": "12:00",
-   "kcal": 642,
-   "p": 63
+   "kcal": 714,
+   "p": 55
   },
   {
    "nombre": "C3",
    "hora": "15:30",
-   "kcal": 661,
-   "p": 66
+   "kcal": 792,
+   "p": 58
   }
  ],
- "kcal": 1900,
- "p": 190,
- "c": 150,
- "g": 60,
+ "kcal": 2449,
+ "p": 185,
+ "c": 281,
+ "g": 65,
  "agua_l": 3.8,
- "linea1": "FORGE · S18 · MIÉ 17 mar",
- "linea2": "🥩 LEG PUSH + 🍗 LEG PULL · 6:00–8:00",
+ "linea1": "FORGE · S11 · MIÉ 17 mar",
+ "linea2": "Leg Push + Leg Pull · 6:00–8:00",
  "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:45 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
- "linea4": "1,900 kcal · P 190 · 💧 3.8 L",
+ "linea4": "2,449 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

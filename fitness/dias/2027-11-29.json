@@ -1,50 +1,45 @@
 {
  "fecha": "2027-11-29",
  "dia": "lun 29 nov",
- "fase": "REVERSA",
- "semana": null,
- "rutina": "🛡️ CHEST + 💪 BICEP · 6:00–8:00",
+ "estado": "plan",
+ "fase": "CORTE FINAL",
+ "semana": 9,
+ "rutina": "Chest · 6:00–7:45",
  "cafe": "5:15",
- "pre": "5:30",
+ "pre": null,
  "ventana": {
-  "abre": "5:30",
+  "abre": "8:30",
   "cierra": "16:00",
-  "tipo": "13.5:10.5"
+  "tipo": "16:8"
  },
  "comidas": [
   {
-   "nombre": "Pre",
-   "hora": "5:30",
-   "kcal": 123,
-   "p": 27
-  },
-  {
    "nombre": "C1",
-   "hora": "8:45",
-   "kcal": 760,
-   "p": 41
+   "hora": "8:30",
+   "kcal": 782,
+   "p": 65
   },
   {
    "nombre": "C2",
    "hora": "12:00",
-   "kcal": 828,
-   "p": 65
+   "kcal": 767,
+   "p": 60
   },
   {
    "nombre": "C3",
    "hora": "15:30",
-   "kcal": 724,
-   "p": 53
+   "kcal": 695,
+   "p": 60
   }
  ],
- "kcal": 2435,
+ "kcal": 2235,
  "p": 185,
- "c": 300,
+ "c": 250,
  "g": 55,
  "agua_l": 3.8,
- "linea1": "REVERSA · LUN 29 nov",
- "linea2": "🛡️ CHEST + 💪 BICEP · 6:00–8:00",
- "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:45 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
- "linea4": "2,435 kcal · P 185 · 💧 3.8 L",
+ "linea1": "CORTE FINAL · S9 · LUN 29 nov",
+ "linea2": "Chest · 6:00–7:45",
+ "linea3": "☕ 5:15 · 🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
+ "linea4": "2,235 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

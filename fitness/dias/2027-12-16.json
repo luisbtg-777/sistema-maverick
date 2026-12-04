@@ -1,50 +1,45 @@
 {
  "fecha": "2027-12-16",
  "dia": "jue 16 dic",
- "fase": "REVERSA",
+ "estado": "plan",
+ "fase": "PUENTE",
  "semana": null,
- "rutina": "🥥 SHOULDER + 🗻 TRAPS · 6:00–8:00",
- "cafe": "5:15",
- "pre": "5:30",
+ "rutina": "🛋️ Descanso",
+ "cafe": null,
+ "pre": null,
  "ventana": {
-  "abre": "5:30",
+  "abre": "8:30",
   "cierra": "16:00",
-  "tipo": "13.5:10.5"
+  "tipo": "16:8"
  },
  "comidas": [
   {
-   "nombre": "Pre",
-   "hora": "5:30",
-   "kcal": 123,
-   "p": 27
-  },
-  {
    "nombre": "C1",
-   "hora": "8:45",
-   "kcal": 925,
-   "p": 44
+   "hora": "8:30",
+   "kcal": 599,
+   "p": 62
   },
   {
    "nombre": "C2",
    "hora": "12:00",
-   "kcal": 935,
-   "p": 68
+   "kcal": 645,
+   "p": 61
   },
   {
    "nombre": "C3",
    "hora": "15:30",
-   "kcal": 752,
-   "p": 48
+   "kcal": 682,
+   "p": 64
   }
  ],
- "kcal": 2735,
+ "kcal": 1960,
  "p": 185,
- "c": 375,
- "g": 55,
+ "c": 170,
+ "g": 60,
  "agua_l": 3.8,
- "linea1": "REVERSA · JUE 16 dic",
- "linea2": "🥥 SHOULDER + 🗻 TRAPS · 6:00–8:00",
- "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:45 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
- "linea4": "2,735 kcal · P 185 · 💧 3.8 L",
+ "linea1": "PUENTE · JUE 16 dic",
+ "linea2": "🛋️ Descanso",
+ "linea3": "🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
+ "linea4": "1,960 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

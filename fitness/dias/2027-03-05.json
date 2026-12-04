@@ -1,9 +1,10 @@
 {
  "fecha": "2027-03-05",
  "dia": "vie 5 mar",
+ "estado": "plan",
  "fase": "FORGE",
- "semana": 16,
- "rutina": "🤸 SKILLS + 💥 BOMBEO · 7:00–7:45 (opcional)",
+ "semana": 9,
+ "rutina": "Skills + Bombeo · 7:00–7:45 (opcional)",
  "cafe": "6:00",
  "pre": null,
  "ventana": {
@@ -36,8 +37,8 @@
  "c": 150,
  "g": 60,
  "agua_l": 3.8,
- "linea1": "FORGE · S16 · VIE 5 mar",
- "linea2": "🤸 SKILLS + 💥 BOMBEO · 7:00–7:45 (opcional)",
+ "linea1": "FORGE · S9 · VIE 5 mar",
+ "linea2": "Skills + Bombeo · 7:00–7:45 (opcional)",
  "linea3": "☕ 6:00 · 🍳 8:45 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
  "linea4": "1,900 kcal · P 190 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"

@@ -1,9 +1,10 @@
 {
  "fecha": "2027-04-19",
  "dia": "lun 19 abr",
- "fase": "HYPER",
- "semana": 23,
- "rutina": "🛡️ CHEST + 🧲 TRICEP · 6:00–7:45",
+ "estado": "plan",
+ "fase": "FORGE",
+ "semana": 16,
+ "rutina": "Chest + Bicep · 6:00–8:00",
  "cafe": "5:15",
  "pre": "5:30",
  "ventana": {
@@ -15,36 +16,36 @@
   {
    "nombre": "Pre",
    "hora": "5:30",
-   "kcal": 241,
-   "p": 28
+   "kcal": 123,
+   "p": 27
   },
   {
    "nombre": "C1",
-   "hora": "8:30",
-   "kcal": 609,
-   "p": 37
+   "hora": "8:45",
+   "kcal": 781,
+   "p": 44
   },
   {
    "nombre": "C2",
    "hora": "12:00",
-   "kcal": 774,
-   "p": 59
+   "kcal": 701,
+   "p": 55
   },
   {
    "nombre": "C3",
    "hora": "15:30",
-   "kcal": 681,
+   "kcal": 790,
    "p": 60
   }
  ],
- "kcal": 2300,
+ "kcal": 2401,
  "p": 185,
- "c": 255,
- "g": 60,
+ "c": 269,
+ "g": 65,
  "agua_l": 3.8,
- "linea1": "HYPER · S23 · LUN 19 abr",
- "linea2": "🛡️ CHEST + 🧲 TRICEP · 6:00–7:45",
- "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
- "linea4": "2,300 kcal · P 185 · 💧 3.8 L",
+ "linea1": "FORGE · S16 · LUN 19 abr",
+ "linea2": "Chest + Bicep · 6:00–8:00",
+ "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:45 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
+ "linea4": "2,401 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

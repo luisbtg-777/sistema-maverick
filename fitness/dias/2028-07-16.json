@@ -1,8 +1,9 @@
 {
  "fecha": "2028-07-16",
  "dia": "dom 16 jul",
- "fase": "REVERSA",
- "semana": null,
+ "estado": "plan",
+ "fase": "MINI-CORTE",
+ "semana": 4,
  "rutina": "🛋️ Descanso",
  "cafe": null,
  "pre": null,
@@ -15,24 +16,24 @@
   {
    "nombre": "C1",
    "hora": "12:00",
-   "kcal": 1405,
-   "p": 104
+   "kcal": 1111,
+   "p": 89
   },
   {
    "nombre": "C2",
    "hora": "15:30",
-   "kcal": 1298,
-   "p": 85
+   "kcal": 1238,
+   "p": 97
   }
  ],
- "kcal": 2700,
+ "kcal": 2345,
  "p": 185,
- "c": 355,
- "g": 60,
+ "c": 255,
+ "g": 65,
  "agua_l": 3.8,
- "linea1": "REVERSA · DOM 16 jul",
+ "linea1": "MINI-CORTE · S4 · DOM 16 jul",
  "linea2": "🛋️ Descanso",
  "linea3": "🍳 12:00 · 🍖 15:30 · 🔒 16:00",
- "linea4": "2,700 kcal · P 185 · 💧 3.8 L",
+ "linea4": "2,345 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

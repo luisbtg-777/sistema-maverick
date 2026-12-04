@@ -1,9 +1,10 @@
 {
  "fecha": "2027-05-15",
  "dia": "sáb 15 may",
+ "estado": "plan",
  "fase": "HYPER",
- "semana": 26,
- "rutina": "🦵🏼 LEG 2 + 🥥 SHOULDER 2 · 9:15–11:00",
+ "semana": 19,
+ "rutina": "Leg 2 + Shoulder 2 · 9:15–11:00",
  "cafe": "8:30",
  "pre": "8:45",
  "ventana": {
@@ -36,8 +37,8 @@
  "c": 155,
  "g": 60,
  "agua_l": 3.8,
- "linea1": "HYPER · S26 · SÁB 15 may",
- "linea2": "🦵🏼 LEG 2 + 🥥 SHOULDER 2 · 9:15–11:00",
+ "linea1": "HYPER · S19 · SÁB 15 may",
+ "linea2": "Leg 2 + Shoulder 2 · 9:15–11:00",
  "linea3": "☕ 8:30 · 🥤 8:45 · 🍳 12:00 · 🍖 15:30 · 🔒 16:00",
  "linea4": "1,900 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"

@@ -1,40 +1,41 @@
 {
  "fecha": "2028-06-30",
  "dia": "vie 30 jun",
- "fase": "REVERSA",
- "semana": null,
- "rutina": "🤸 SKILLS + 💥 BOMBEO · 7:00–7:45 (opcional)",
- "cafe": "6:00",
- "pre": "6:30",
+ "estado": "plan",
+ "fase": "MINI-CORTE",
+ "semana": 2,
+ "rutina": "Arm · 6:00–7:45",
+ "cafe": "5:15",
+ "pre": "5:30",
  "ventana": {
-  "abre": "6:30",
+  "abre": "5:30",
   "cierra": "16:00",
-  "tipo": "14.5:9.5"
+  "tipo": "13.5:10.5"
  },
  "comidas": [
   {
    "nombre": "Pre",
-   "hora": "6:30",
+   "hora": "5:30",
    "kcal": 123,
    "p": 27
   },
   {
    "nombre": "C1",
-   "hora": "8:45",
-   "kcal": 735,
-   "p": 40
+   "hora": "8:30",
+   "kcal": 788,
+   "p": 44
   },
   {
    "nombre": "C2",
    "hora": "12:00",
-   "kcal": 815,
-   "p": 65
+   "kcal": 659,
+   "p": 52
   },
   {
    "nombre": "C3",
    "hora": "15:30",
-   "kcal": 731,
-   "p": 56
+   "kcal": 815,
+   "p": 63
   }
  ],
  "kcal": 2400,
@@ -42,9 +43,9 @@
  "c": 280,
  "g": 60,
  "agua_l": 3.8,
- "linea1": "REVERSA · VIE 30 jun",
- "linea2": "🤸 SKILLS + 💥 BOMBEO · 7:00–7:45 (opcional)",
- "linea3": "☕ 6:00 · 🥤 6:30 · 🍳 8:45 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
+ "linea1": "MINI-CORTE · S2 · VIE 30 jun",
+ "linea2": "Arm · 6:00–7:45",
+ "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
  "linea4": "2,400 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

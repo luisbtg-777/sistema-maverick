@@ -1,44 +1,24 @@
 {
  "fecha": "2027-01-01",
  "dia": "vie 1 ene",
- "fase": "FORGE",
- "semana": 7,
- "rutina": "🛋️ Descanso",
+ "estado": "pre",
+ "faltan_dias": 3,
+ "inicio": "2027-01-04",
+ "fase": "CUENTA REGRESIVA",
+ "semana": null,
+ "rutina": "🏁 Arrancas el lun 4 ene",
  "cafe": null,
  "pre": null,
- "ventana": {
-  "abre": "8:30",
-  "cierra": "16:00",
-  "tipo": "16:8"
- },
- "comidas": [
-  {
-   "nombre": "C1",
-   "hora": "8:30",
-   "kcal": 929,
-   "p": 72
-  },
-  {
-   "nombre": "C2",
-   "hora": "12:00",
-   "kcal": 714,
-   "p": 55
-  },
-  {
-   "nombre": "C3",
-   "hora": "15:30",
-   "kcal": 792,
-   "p": 58
-  }
- ],
- "kcal": 2449,
- "p": 185,
- "c": 281,
- "g": 65,
- "agua_l": 3.8,
- "linea1": "FORGE · S7 · VIE 1 ene",
- "linea2": "🛋️ Descanso",
- "linea3": "🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
- "linea4": "2,449 kcal · P 185 · 💧 3.8 L",
+ "ventana": null,
+ "comidas": [],
+ "kcal": null,
+ "p": null,
+ "c": null,
+ "g": null,
+ "agua_l": null,
+ "linea1": "🏁 3 días · VIE 1 ene",
+ "linea2": "Arrancas el lun 4 ene",
+ "linea3": "BASICS · 4 semanas",
+ "linea4": "",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

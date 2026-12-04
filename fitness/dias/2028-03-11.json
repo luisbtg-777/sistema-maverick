@@ -1,20 +1,21 @@
 {
  "fecha": "2028-03-11",
  "dia": "sáb 11 mar",
+ "estado": "plan",
  "fase": "VOLUMEN",
- "semana": null,
- "rutina": "🥥 SHOULDER + 🍑 GLUTE 100 · 9:00–11:00",
- "cafe": "8:15",
- "pre": "8:30",
+ "semana": 4,
+ "rutina": "Leg 2 + Shoulder 2 · 9:15–11:00",
+ "cafe": "8:30",
+ "pre": "8:45",
  "ventana": {
-  "abre": "8:30",
+  "abre": "8:45",
   "cierra": "16:00",
   "tipo": "2 comidas"
  },
  "comidas": [
   {
    "nombre": "Pre",
-   "hora": "8:30",
+   "hora": "8:45",
    "kcal": 241,
    "p": 28
   },
@@ -42,9 +43,9 @@
  "c": 440,
  "g": 75,
  "agua_l": 3.8,
- "linea1": "VOLUMEN · SÁB 11 mar",
- "linea2": "🥥 SHOULDER + 🍑 GLUTE 100 · 9:00–11:00",
- "linea3": "☕ 8:15 · 🥤 8:30 · 🍳 12:00 · 🍽️ 13:30 · 🍖 15:30 · 🔒 16:00",
+ "linea1": "VOLUMEN · S4 · SÁB 11 mar",
+ "linea2": "Leg 2 + Shoulder 2 · 9:15–11:00",
+ "linea3": "☕ 8:30 · 🥤 8:45 · 🍳 12:00 · 🍽️ 13:30 · 🍖 15:30 · 🔒 16:00",
  "linea4": "3,035 kcal · P 150 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

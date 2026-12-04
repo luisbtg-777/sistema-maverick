@@ -1,9 +1,10 @@
 {
  "fecha": "2028-04-18",
  "dia": "mar 18 abr",
+ "estado": "plan",
  "fase": "VOLUMEN",
- "semana": null,
- "rutina": "🪽 BACK + 🧲 TRICEP · 6:00–8:00",
+ "semana": 10,
+ "rutina": "Pull · 6:00–8:00",
  "cafe": "5:15",
  "pre": "5:30",
  "ventana": {
@@ -42,8 +43,8 @@
  "c": 440,
  "g": 75,
  "agua_l": 3.8,
- "linea1": "VOLUMEN · MAR 18 abr",
- "linea2": "🪽 BACK + 🧲 TRICEP · 6:00–8:00",
+ "linea1": "VOLUMEN · S10 · MAR 18 abr",
+ "linea2": "Pull · 6:00–8:00",
  "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:45 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
  "linea4": "3,035 kcal · P 150 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"

@@ -1,44 +1,45 @@
 {
  "fecha": "2027-01-15",
  "dia": "vie 15 ene",
- "fase": "FORGE",
- "semana": 9,
- "rutina": "🤸 SKILLS + 💥 BOMBEO · 7:00–7:45 (opcional)",
- "cafe": "6:00",
+ "estado": "plan",
+ "fase": "BASICS",
+ "semana": 2,
+ "rutina": "Hombro · 6:00–7:45",
+ "cafe": "5:15",
  "pre": null,
  "ventana": {
-  "abre": "8:45",
+  "abre": "8:30",
   "cierra": "16:00",
   "tipo": "16:8"
  },
  "comidas": [
   {
    "nombre": "C1",
-   "hora": "8:45",
-   "kcal": 616,
-   "p": 61
+   "hora": "8:30",
+   "kcal": 706,
+   "p": 64
   },
   {
    "nombre": "C2",
    "hora": "12:00",
-   "kcal": 642,
+   "kcal": 691,
    "p": 63
   },
   {
    "nombre": "C3",
    "hora": "15:30",
-   "kcal": 661,
+   "kcal": 685,
    "p": 66
   }
  ],
- "kcal": 1900,
+ "kcal": 2060,
  "p": 190,
- "c": 150,
+ "c": 190,
  "g": 60,
  "agua_l": 3.8,
- "linea1": "FORGE · S9 · VIE 15 ene",
- "linea2": "🤸 SKILLS + 💥 BOMBEO · 7:00–7:45 (opcional)",
- "linea3": "☕ 6:00 · 🍳 8:45 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
- "linea4": "1,900 kcal · P 190 · 💧 3.8 L",
+ "linea1": "BASICS · S2 · VIE 15 ene",
+ "linea2": "Hombro · 6:00–7:45",
+ "linea3": "☕ 5:15 · 🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
+ "linea4": "2,060 kcal · P 190 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

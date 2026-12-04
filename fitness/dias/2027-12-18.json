@@ -1,7 +1,8 @@
 {
  "fecha": "2027-12-18",
  "dia": "sáb 18 dic",
- "fase": "REVERSA",
+ "estado": "plan",
+ "fase": "PUENTE",
  "semana": null,
  "rutina": "🛋️ Descanso",
  "cafe": null,
@@ -15,24 +16,24 @@
   {
    "nombre": "C1",
    "hora": "12:00",
-   "kcal": 1585,
-   "p": 118
+   "kcal": 1029,
+   "p": 106
   },
   {
    "nombre": "C2",
    "hora": "15:30",
-   "kcal": 1153,
-   "p": 71
+   "kcal": 893,
+   "p": 82
   }
  ],
- "kcal": 2735,
+ "kcal": 1960,
  "p": 185,
- "c": 375,
- "g": 55,
+ "c": 170,
+ "g": 60,
  "agua_l": 3.8,
- "linea1": "REVERSA · SÁB 18 dic",
+ "linea1": "PUENTE · SÁB 18 dic",
  "linea2": "🛋️ Descanso",
  "linea3": "🍳 12:00 · 🍖 15:30 · 🔒 16:00",
- "linea4": "2,735 kcal · P 185 · 💧 3.8 L",
+ "linea4": "1,960 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

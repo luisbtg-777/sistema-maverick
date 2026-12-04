@@ -1,44 +1,24 @@
 {
  "fecha": "2026-11-28",
  "dia": "sáb 28 nov",
- "fase": "BASICS",
- "semana": 2,
- "rutina": "🧲 TRÍCEP · 9:15–11:00",
- "cafe": "8:30",
- "pre": "8:45",
- "ventana": {
-  "abre": "8:45",
-  "cierra": "16:00",
-  "tipo": "2 comidas"
- },
- "comidas": [
-  {
-   "nombre": "Pre",
-   "hora": "8:45",
-   "kcal": 105,
-   "p": 23
-  },
-  {
-   "nombre": "C1",
-   "hora": "12:00",
-   "kcal": 991,
-   "p": 84
-  },
-  {
-   "nombre": "C2",
-   "hora": "15:30",
-   "kcal": 944,
-   "p": 83
-  }
- ],
- "kcal": 2060,
- "p": 190,
- "c": 190,
- "g": 60,
- "agua_l": 3.8,
- "linea1": "BASICS · S2 · SÁB 28 nov",
- "linea2": "🧲 TRÍCEP · 9:15–11:00",
- "linea3": "☕ 8:30 · 🥤 8:45 · 🍳 12:00 · 🍖 15:30 · 🔒 16:00",
- "linea4": "2,060 kcal · P 190 · 💧 3.8 L",
+ "estado": "pre",
+ "faltan_dias": 37,
+ "inicio": "2027-01-04",
+ "fase": "CUENTA REGRESIVA",
+ "semana": null,
+ "rutina": "🏁 Arrancas el lun 4 ene",
+ "cafe": null,
+ "pre": null,
+ "ventana": null,
+ "comidas": [],
+ "kcal": null,
+ "p": null,
+ "c": null,
+ "g": null,
+ "agua_l": null,
+ "linea1": "🏁 37 días · SÁB 28 nov",
+ "linea2": "Arrancas el lun 4 ene",
+ "linea3": "BASICS · 4 semanas",
+ "linea4": "",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

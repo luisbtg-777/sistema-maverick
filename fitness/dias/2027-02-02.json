@@ -1,9 +1,10 @@
 {
  "fecha": "2027-02-02",
  "dia": "mar 2 feb",
+ "estado": "plan",
  "fase": "FORGE",
- "semana": 12,
- "rutina": "🪽 BACK + 🧲 TRICEP · 6:00–8:00",
+ "semana": 5,
+ "rutina": "Back + Tricep · 6:00–8:00",
  "cafe": "5:15",
  "pre": null,
  "ventana": {
@@ -36,8 +37,8 @@
  "c": 150,
  "g": 60,
  "agua_l": 3.8,
- "linea1": "FORGE · S12 · MAR 2 feb",
- "linea2": "🪽 BACK + 🧲 TRICEP · 6:00–8:00",
+ "linea1": "FORGE · S5 · MAR 2 feb",
+ "linea2": "Back + Tricep · 6:00–8:00",
  "linea3": "☕ 5:15 · 🍳 8:45 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
  "linea4": "1,900 kcal · P 190 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"

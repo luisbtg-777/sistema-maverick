@@ -1,9 +1,10 @@
 {
  "fecha": "2028-07-10",
  "dia": "lun 10 jul",
- "fase": "REVERSA",
- "semana": null,
- "rutina": "🛡️ CHEST + 💪 BICEP · 6:00–8:00",
+ "estado": "plan",
+ "fase": "MINI-CORTE",
+ "semana": 4,
+ "rutina": "Chest · 6:00–7:45",
  "cafe": "5:15",
  "pre": "5:30",
  "ventana": {
@@ -20,31 +21,31 @@
   },
   {
    "nombre": "C1",
-   "hora": "8:45",
-   "kcal": 899,
-   "p": 44
+   "hora": "8:30",
+   "kcal": 1166,
+   "p": 53
   },
   {
    "nombre": "C2",
    "hora": "12:00",
-   "kcal": 923,
-   "p": 67
+   "kcal": 743,
+   "p": 50
   },
   {
    "nombre": "C3",
    "hora": "15:30",
-   "kcal": 758,
-   "p": 51
+   "kcal": 790,
+   "p": 55
   }
  ],
- "kcal": 2700,
+ "kcal": 2820,
  "p": 185,
- "c": 355,
+ "c": 385,
  "g": 60,
  "agua_l": 3.8,
- "linea1": "REVERSA · LUN 10 jul",
- "linea2": "🛡️ CHEST + 💪 BICEP · 6:00–8:00",
- "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:45 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
- "linea4": "2,700 kcal · P 185 · 💧 3.8 L",
+ "linea1": "MINI-CORTE · S4 · LUN 10 jul",
+ "linea2": "Chest · 6:00–7:45",
+ "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
+ "linea4": "2,820 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

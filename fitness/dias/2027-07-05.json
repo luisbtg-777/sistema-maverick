@@ -1,9 +1,10 @@
 {
  "fecha": "2027-07-05",
  "dia": "lun 5 jul",
- "fase": "CUTTING",
- "semana": 34,
- "rutina": "🛡️ CHEST · 6:00–7:45",
+ "estado": "plan",
+ "fase": "DEF",
+ "semana": 27,
+ "rutina": "Chest · 6:00–7:45",
  "cafe": "5:15",
  "pre": null,
  "ventana": {
@@ -21,24 +22,24 @@
   {
    "nombre": "C2",
    "hora": "12:00",
-   "kcal": 754,
+   "kcal": 819,
    "p": 59
   },
   {
    "nombre": "C3",
    "hora": "15:30",
-   "kcal": 690,
+   "kcal": 718,
    "p": 60
   }
  ],
- "kcal": 2215,
+ "kcal": 2301,
  "p": 185,
- "c": 245,
- "g": 55,
+ "c": 244,
+ "g": 65,
  "agua_l": 3.8,
- "linea1": "CUTTING · S34 · LUN 5 jul",
- "linea2": "🛡️ CHEST · 6:00–7:45",
+ "linea1": "DEF · S27 · LUN 5 jul",
+ "linea2": "Chest · 6:00–7:45",
  "linea3": "☕ 5:15 · 🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
- "linea4": "2,215 kcal · P 185 · 💧 3.8 L",
+ "linea4": "2,301 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

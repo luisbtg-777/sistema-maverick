@@ -1,9 +1,10 @@
 {
  "fecha": "2027-03-11",
  "dia": "jue 11 mar",
+ "estado": "plan",
  "fase": "FORGE",
- "semana": 17,
- "rutina": "🥥 SHOULDER + 🗻 TRAPS · 6:00–8:00",
+ "semana": 10,
+ "rutina": "Shoulder + Traps · 6:00–8:00",
  "cafe": "5:15",
  "pre": null,
  "ventana": {
@@ -36,8 +37,8 @@
  "c": 150,
  "g": 60,
  "agua_l": 3.8,
- "linea1": "FORGE · S17 · JUE 11 mar",
- "linea2": "🥥 SHOULDER + 🗻 TRAPS · 6:00–8:00",
+ "linea1": "FORGE · S10 · JUE 11 mar",
+ "linea2": "Shoulder + Traps · 6:00–8:00",
  "linea3": "☕ 5:15 · 🍳 8:45 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
  "linea4": "1,900 kcal · P 190 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"

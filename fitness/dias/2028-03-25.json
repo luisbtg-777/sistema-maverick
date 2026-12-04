@@ -1,22 +1,29 @@
 {
  "fecha": "2028-03-25",
  "dia": "sáb 25 mar",
+ "estado": "plan",
  "fase": "VOLUMEN",
- "semana": null,
- "rutina": "🛋️ Descanso",
- "cafe": null,
- "pre": null,
+ "semana": 6,
+ "rutina": "Leg 2 + Shoulder 2 · 9:15–11:00",
+ "cafe": "8:30",
+ "pre": "8:45",
  "ventana": {
-  "abre": "12:00",
+  "abre": "8:45",
   "cierra": "16:00",
   "tipo": "2 comidas"
  },
  "comidas": [
   {
+   "nombre": "Pre",
+   "hora": "8:45",
+   "kcal": 241,
+   "p": 28
+  },
+  {
    "nombre": "C1",
    "hora": "12:00",
-   "kcal": 1276,
-   "p": 64
+   "kcal": 1036,
+   "p": 36
   },
   {
    "nombre": "Batido",
@@ -36,9 +43,9 @@
  "c": 440,
  "g": 75,
  "agua_l": 3.8,
- "linea1": "VOLUMEN · SÁB 25 mar",
- "linea2": "🛋️ Descanso",
- "linea3": "🍳 12:00 · 🍽️ 13:30 · 🍖 15:30 · 🔒 16:00",
+ "linea1": "VOLUMEN · S6 · SÁB 25 mar",
+ "linea2": "Leg 2 + Shoulder 2 · 9:15–11:00",
+ "linea3": "☕ 8:30 · 🥤 8:45 · 🍳 12:00 · 🍽️ 13:30 · 🍖 15:30 · 🔒 16:00",
  "linea4": "3,035 kcal · P 150 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

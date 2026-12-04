@@ -1,8 +1,9 @@
 {
  "fecha": "2028-05-14",
  "dia": "dom 14 may",
- "fase": "MINI-CORTE",
- "semana": null,
+ "estado": "plan",
+ "fase": "VOLUMEN",
+ "semana": 13,
  "rutina": "🛋️ Descanso",
  "cafe": null,
  "pre": null,
@@ -15,24 +16,30 @@
   {
    "nombre": "C1",
    "hora": "12:00",
-   "kcal": 1111,
-   "p": 89
+   "kcal": 1069,
+   "p": 50
+  },
+  {
+   "nombre": "Batido",
+   "hora": "13:30",
+   "kcal": 794,
+   "p": 50
   },
   {
    "nombre": "C2",
    "hora": "15:30",
-   "kcal": 1238,
-   "p": 97
+   "kcal": 1134,
+   "p": 50
   }
  ],
- "kcal": 2345,
- "p": 185,
- "c": 255,
- "g": 65,
+ "kcal": 2980,
+ "p": 150,
+ "c": 415,
+ "g": 80,
  "agua_l": 3.8,
- "linea1": "MINI-CORTE · DOM 14 may",
+ "linea1": "VOLUMEN · S13 · DOM 14 may",
  "linea2": "🛋️ Descanso",
- "linea3": "🍳 12:00 · 🍖 15:30 · 🔒 16:00",
- "linea4": "2,345 kcal · P 185 · 💧 3.8 L",
+ "linea3": "🍳 12:00 · 🍽️ 13:30 · 🍖 15:30 · 🔒 16:00",
+ "linea4": "2,980 kcal · P 150 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

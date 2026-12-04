@@ -1,50 +1,45 @@
 {
  "fecha": "2027-01-18",
  "dia": "lun 18 ene",
- "fase": "FORGE",
- "semana": 10,
- "rutina": "🛡️ CHEST + 💪 BICEP · 6:00–8:00",
+ "estado": "plan",
+ "fase": "BASICS",
+ "semana": 3,
+ "rutina": "Bícep · 6:00–7:45",
  "cafe": "5:15",
- "pre": "5:30",
+ "pre": null,
  "ventana": {
-  "abre": "5:30",
+  "abre": "8:30",
   "cierra": "16:00",
-  "tipo": "13.5:10.5"
+  "tipo": "16:8"
  },
  "comidas": [
   {
-   "nombre": "Pre",
-   "hora": "5:30",
-   "kcal": 241,
-   "p": 28
-  },
-  {
    "nombre": "C1",
-   "hora": "8:45",
-   "kcal": 724,
-   "p": 43
+   "hora": "8:30",
+   "kcal": 706,
+   "p": 64
   },
   {
    "nombre": "C2",
    "hora": "12:00",
-   "kcal": 647,
-   "p": 57
+   "kcal": 691,
+   "p": 63
   },
   {
    "nombre": "C3",
    "hora": "15:30",
-   "kcal": 765,
-   "p": 62
+   "kcal": 685,
+   "p": 66
   }
  ],
- "kcal": 2380,
+ "kcal": 2060,
  "p": 190,
- "c": 270,
+ "c": 190,
  "g": 60,
  "agua_l": 3.8,
- "linea1": "FORGE · S10 · LUN 18 ene",
- "linea2": "🛡️ CHEST + 💪 BICEP · 6:00–8:00",
- "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:45 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
- "linea4": "2,380 kcal · P 190 · 💧 3.8 L",
+ "linea1": "BASICS · S3 · LUN 18 ene",
+ "linea2": "Bícep · 6:00–7:45",
+ "linea3": "☕ 5:15 · 🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
+ "linea4": "2,060 kcal · P 190 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

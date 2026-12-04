@@ -1,9 +1,10 @@
 {
  "fecha": "2027-05-11",
  "dia": "mar 11 may",
+ "estado": "plan",
  "fase": "HYPER",
- "semana": 26,
- "rutina": "🪽 BACK + 💪 BICEP · 6:00–7:45",
+ "semana": 19,
+ "rutina": "Back + Bicep · 6:00–7:45",
  "cafe": "5:15",
  "pre": "5:30",
  "ventana": {
@@ -42,8 +43,8 @@
  "c": 155,
  "g": 60,
  "agua_l": 3.8,
- "linea1": "HYPER · S26 · MAR 11 may",
- "linea2": "🪽 BACK + 💪 BICEP · 6:00–7:45",
+ "linea1": "HYPER · S19 · MAR 11 may",
+ "linea2": "Back + Bicep · 6:00–7:45",
  "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
  "linea4": "1,900 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"

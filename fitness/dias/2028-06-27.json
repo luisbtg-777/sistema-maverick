@@ -1,9 +1,10 @@
 {
  "fecha": "2028-06-27",
  "dia": "mar 27 jun",
- "fase": "REVERSA",
- "semana": null,
- "rutina": "🪽 BACK + 🧲 TRICEP · 6:00–8:00",
+ "estado": "plan",
+ "fase": "MINI-CORTE",
+ "semana": 2,
+ "rutina": "Back · 6:00–7:45",
  "cafe": "5:15",
  "pre": "5:30",
  "ventana": {
@@ -20,21 +21,21 @@
   },
   {
    "nombre": "C1",
-   "hora": "8:45",
-   "kcal": 735,
-   "p": 40
+   "hora": "8:30",
+   "kcal": 788,
+   "p": 44
   },
   {
    "nombre": "C2",
    "hora": "12:00",
-   "kcal": 815,
-   "p": 65
+   "kcal": 659,
+   "p": 52
   },
   {
    "nombre": "C3",
    "hora": "15:30",
-   "kcal": 731,
-   "p": 56
+   "kcal": 815,
+   "p": 63
   }
  ],
  "kcal": 2400,
@@ -42,9 +43,9 @@
  "c": 280,
  "g": 60,
  "agua_l": 3.8,
- "linea1": "REVERSA · MAR 27 jun",
- "linea2": "🪽 BACK + 🧲 TRICEP · 6:00–8:00",
- "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:45 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
+ "linea1": "MINI-CORTE · S2 · MAR 27 jun",
+ "linea2": "Back · 6:00–7:45",
+ "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
  "linea4": "2,400 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

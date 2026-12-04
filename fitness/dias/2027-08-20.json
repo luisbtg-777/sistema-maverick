@@ -1,9 +1,10 @@
 {
  "fecha": "2027-08-20",
  "dia": "vie 20 ago",
- "fase": "CORTE FINAL",
- "semana": null,
- "rutina": "💪 ARM · 6:00–7:45",
+ "estado": "plan",
+ "fase": "CUT",
+ "semana": 33,
+ "rutina": "Arm · 6:00–7:45",
  "cafe": "5:15",
  "pre": null,
  "ventana": {
@@ -15,30 +16,30 @@
   {
    "nombre": "C1",
    "hora": "8:30",
-   "kcal": 561,
-   "p": 61
+   "kcal": 738,
+   "p": 65
   },
   {
    "nombre": "C2",
    "hora": "12:00",
-   "kcal": 620,
-   "p": 61
+   "kcal": 808,
+   "p": 60
   },
   {
    "nombre": "C3",
    "hora": "15:30",
-   "kcal": 664,
-   "p": 64
+   "kcal": 709,
+   "p": 60
   }
  ],
- "kcal": 1835,
+ "kcal": 2249,
  "p": 185,
- "c": 150,
- "g": 55,
+ "c": 231,
+ "g": 65,
  "agua_l": 3.8,
- "linea1": "CORTE FINAL · VIE 20 ago",
- "linea2": "💪 ARM · 6:00–7:45",
+ "linea1": "CUT · S33 · VIE 20 ago",
+ "linea2": "Arm · 6:00–7:45",
  "linea3": "☕ 5:15 · 🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
- "linea4": "1,835 kcal · P 185 · 💧 3.8 L",
+ "linea4": "2,249 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

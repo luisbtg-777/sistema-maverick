@@ -1,38 +1,45 @@
 {
  "fecha": "2027-11-13",
  "dia": "sáb 13 nov",
- "fase": "PUENTE",
- "semana": null,
- "rutina": "🛋️ Descanso",
- "cafe": null,
- "pre": null,
+ "estado": "plan",
+ "fase": "CORTE FINAL",
+ "semana": 6,
+ "rutina": "Cardio · 9:45–11:00 (opcional)",
+ "cafe": "9:00",
+ "pre": "9:15",
  "ventana": {
-  "abre": "12:00",
+  "abre": "9:15",
   "cierra": "16:00",
   "tipo": "2 comidas"
  },
  "comidas": [
   {
+   "nombre": "Pre",
+   "hora": "9:15",
+   "kcal": 105,
+   "p": 23
+  },
+  {
    "nombre": "C1",
    "hora": "12:00",
-   "kcal": 1029,
-   "p": 106
+   "kcal": 865,
+   "p": 81
   },
   {
    "nombre": "C2",
    "hora": "15:30",
-   "kcal": 893,
-   "p": 82
+   "kcal": 856,
+   "p": 81
   }
  ],
- "kcal": 1960,
+ "kcal": 1835,
  "p": 185,
- "c": 170,
- "g": 60,
+ "c": 150,
+ "g": 55,
  "agua_l": 3.8,
- "linea1": "PUENTE · SÁB 13 nov",
- "linea2": "🛋️ Descanso",
- "linea3": "🍳 12:00 · 🍖 15:30 · 🔒 16:00",
- "linea4": "1,960 kcal · P 185 · 💧 3.8 L",
+ "linea1": "CORTE FINAL · S6 · SÁB 13 nov",
+ "linea2": "Cardio · 9:45–11:00 (opcional)",
+ "linea3": "☕ 9:00 · 🥤 9:15 · 🍳 12:00 · 🍖 15:30 · 🔒 16:00",
+ "linea4": "1,835 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

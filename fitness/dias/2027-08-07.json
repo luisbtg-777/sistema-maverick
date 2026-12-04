@@ -1,62 +1,45 @@
 {
  "fecha": "2027-08-07",
  "dia": "sáb 7 ago",
- "fase": "PEAK WEEK",
- "semana": 38,
- "rutina": "Pump opcional 15' · sin pesas · 9:00–9:15",
- "cafe": "8:15",
- "pre": null,
+ "estado": "plan",
+ "fase": "DEF",
+ "semana": 31,
+ "rutina": "Cardio · 9:45–11:00",
+ "cafe": "9:00",
+ "pre": "9:15",
  "ventana": {
-  "abre": "8:00",
-  "cierra": "19:00",
-  "tipo": "11 h"
+  "abre": "9:15",
+  "cierra": "16:00",
+  "tipo": "2 comidas"
  },
  "comidas": [
   {
+   "nombre": "Pre",
+   "hora": "9:15",
+   "kcal": 105,
+   "p": 23
+  },
+  {
    "nombre": "C1",
-   "hora": "8:00",
-   "kcal": 482,
-   "p": 32
+   "hora": "12:00",
+   "kcal": 844,
+   "p": 81
   },
   {
    "nombre": "C2",
-   "hora": "10:15",
-   "kcal": 641,
-   "p": 42
-  },
-  {
-   "nombre": "C3",
-   "hora": "12:30",
-   "kcal": 645,
-   "p": 42
-  },
-  {
-   "nombre": "C4",
-   "hora": "14:45",
-   "kcal": 511,
-   "p": 38
-  },
-  {
-   "nombre": "C5",
-   "hora": "16:45",
-   "kcal": 600,
-   "p": 33
-  },
-  {
-   "nombre": "C6",
-   "hora": "18:45",
-   "kcal": 257,
-   "p": 4
+   "hora": "15:30",
+   "kcal": 843,
+   "p": 81
   }
  ],
- "kcal": 3135,
+ "kcal": 1795,
  "p": 185,
- "c": 520,
- "g": 35,
- "agua_l": 4,
- "linea1": "PEAK WEEK · S38 · SÁB 7 ago",
- "linea2": "Pump opcional 15' · sin pesas · 9:00–9:15",
- "linea3": "☕ 8:15 · 🍳 8:00 · 🍖 10:15 · 🐟 12:30 · 🍽️ 14:45 · 🍽️ 16:45 · 🍽️ 18:45 · 🔒 19:00",
- "linea4": "3,135 kcal · P 185 · 💧 4 L",
+ "c": 140,
+ "g": 55,
+ "agua_l": 3.8,
+ "linea1": "DEF · S31 · SÁB 7 ago",
+ "linea2": "Cardio · 9:45–11:00",
+ "linea3": "☕ 9:00 · 🥤 9:15 · 🍳 12:00 · 🍖 15:30 · 🔒 16:00",
+ "linea4": "1,795 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

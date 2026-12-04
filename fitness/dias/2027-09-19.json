@@ -1,8 +1,9 @@
 {
  "fecha": "2027-09-19",
  "dia": "dom 19 sep",
- "fase": "CORTE FINAL",
- "semana": null,
+ "estado": "plan",
+ "fase": "CUT",
+ "semana": 37,
  "rutina": "🛋️ Descanso",
  "cafe": null,
  "pre": null,
@@ -15,24 +16,24 @@
   {
    "nombre": "C1",
    "hora": "12:00",
-   "kcal": 1039,
-   "p": 91
+   "kcal": 850,
+   "p": 92
   },
   {
    "nombre": "C2",
    "hora": "15:30",
-   "kcal": 1102,
-   "p": 91
+   "kcal": 899,
+   "p": 93
   }
  ],
- "kcal": 2149,
+ "kcal": 1760,
  "p": 185,
- "c": 206,
- "g": 65,
+ "c": 120,
+ "g": 60,
  "agua_l": 3.8,
- "linea1": "CORTE FINAL · DOM 19 sep",
+ "linea1": "CUT · S37 · DOM 19 sep",
  "linea2": "🛋️ Descanso",
  "linea3": "🍳 12:00 · 🍖 15:30 · 🔒 16:00",
- "linea4": "2,149 kcal · P 185 · 💧 3.8 L",
+ "linea4": "1,760 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

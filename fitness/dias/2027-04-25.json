@@ -1,8 +1,9 @@
 {
  "fecha": "2027-04-25",
  "dia": "dom 25 abr",
- "fase": "HYPER",
- "semana": 23,
+ "estado": "plan",
+ "fase": "FORGE",
+ "semana": 16,
  "rutina": "🛋️ Descanso",
  "cafe": null,
  "pre": null,
@@ -15,24 +16,24 @@
   {
    "nombre": "C1",
    "hora": "12:00",
-   "kcal": 890,
+   "kcal": 1165,
    "p": 92
   },
   {
    "nombre": "C2",
    "hora": "15:30",
-   "kcal": 955,
-   "p": 92
+   "kcal": 1233,
+   "p": 93
   }
  ],
- "kcal": 1845,
+ "kcal": 2401,
  "p": 185,
- "c": 130,
+ "c": 269,
  "g": 65,
  "agua_l": 3.8,
- "linea1": "HYPER · S23 · DOM 25 abr",
+ "linea1": "FORGE · S16 · DOM 25 abr",
  "linea2": "🛋️ Descanso",
  "linea3": "🍳 12:00 · 🍖 15:30 · 🔒 16:00",
- "linea4": "1,845 kcal · P 185 · 💧 3.8 L",
+ "linea4": "2,401 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

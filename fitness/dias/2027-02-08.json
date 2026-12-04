@@ -1,9 +1,10 @@
 {
  "fecha": "2027-02-08",
  "dia": "lun 8 feb",
+ "estado": "plan",
  "fase": "FORGE",
- "semana": 13,
- "rutina": "🛡️ CHEST + 💪 BICEP · 6:00–8:00",
+ "semana": 6,
+ "rutina": "Chest + Bicep · 6:00–8:00",
  "cafe": "5:15",
  "pre": "5:30",
  "ventana": {
@@ -21,30 +22,30 @@
   {
    "nombre": "C1",
    "hora": "8:45",
-   "kcal": 724,
-   "p": 43
+   "kcal": 375,
+   "p": 32
   },
   {
    "nombre": "C2",
    "hora": "12:00",
-   "kcal": 647,
-   "p": 57
+   "kcal": 642,
+   "p": 63
   },
   {
    "nombre": "C3",
    "hora": "15:30",
-   "kcal": 765,
-   "p": 62
+   "kcal": 661,
+   "p": 66
   }
  ],
- "kcal": 2380,
+ "kcal": 1900,
  "p": 190,
- "c": 270,
+ "c": 150,
  "g": 60,
  "agua_l": 3.8,
- "linea1": "FORGE · S13 · LUN 8 feb",
- "linea2": "🛡️ CHEST + 💪 BICEP · 6:00–8:00",
+ "linea1": "FORGE · S6 · LUN 8 feb",
+ "linea2": "Chest + Bicep · 6:00–8:00",
  "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:45 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
- "linea4": "2,380 kcal · P 190 · 💧 3.8 L",
+ "linea4": "1,900 kcal · P 190 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

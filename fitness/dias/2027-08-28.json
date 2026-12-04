@@ -1,9 +1,10 @@
 {
  "fecha": "2027-08-28",
  "dia": "sáb 28 ago",
- "fase": "CORTE FINAL",
- "semana": null,
- "rutina": "🔥 CARDIO · 9:45–11:00 (opcional)",
+ "estado": "plan",
+ "fase": "CUT",
+ "semana": 34,
+ "rutina": "Cardio · 9:45–11:00 (opcional)",
  "cafe": "9:00",
  "pre": "9:15",
  "ventana": {
@@ -21,24 +22,24 @@
   {
    "nombre": "C1",
    "hora": "12:00",
-   "kcal": 865,
+   "kcal": 855,
    "p": 81
   },
   {
    "nombre": "C2",
    "hora": "15:30",
-   "kcal": 856,
+   "kcal": 849,
    "p": 81
   }
  ],
- "kcal": 1835,
+ "kcal": 1815,
  "p": 185,
- "c": 150,
+ "c": 145,
  "g": 55,
  "agua_l": 3.8,
- "linea1": "CORTE FINAL · SÁB 28 ago",
- "linea2": "🔥 CARDIO · 9:45–11:00 (opcional)",
+ "linea1": "CUT · S34 · SÁB 28 ago",
+ "linea2": "Cardio · 9:45–11:00 (opcional)",
  "linea3": "☕ 9:00 · 🥤 9:15 · 🍳 12:00 · 🍖 15:30 · 🔒 16:00",
- "linea4": "1,835 kcal · P 185 · 💧 3.8 L",
+ "linea4": "1,815 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

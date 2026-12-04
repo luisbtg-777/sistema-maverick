@@ -1,9 +1,10 @@
 {
  "fecha": "2027-05-10",
  "dia": "lun 10 may",
+ "estado": "plan",
  "fase": "HYPER",
- "semana": 26,
- "rutina": "🛡️ CHEST + 🧲 TRICEP · 6:00–7:45",
+ "semana": 19,
+ "rutina": "Chest + Tricep · 6:00–7:45",
  "cafe": "5:15",
  "pre": "5:30",
  "ventana": {
@@ -21,30 +22,30 @@
   {
    "nombre": "C1",
    "hora": "8:30",
-   "kcal": 388,
-   "p": 33
+   "kcal": 609,
+   "p": 37
   },
   {
    "nombre": "C2",
    "hora": "12:00",
-   "kcal": 633,
-   "p": 60
+   "kcal": 774,
+   "p": 59
   },
   {
    "nombre": "C3",
    "hora": "15:30",
-   "kcal": 650,
-   "p": 63
+   "kcal": 681,
+   "p": 60
   }
  ],
- "kcal": 1900,
+ "kcal": 2300,
  "p": 185,
- "c": 155,
+ "c": 255,
  "g": 60,
  "agua_l": 3.8,
- "linea1": "HYPER · S26 · LUN 10 may",
- "linea2": "🛡️ CHEST + 🧲 TRICEP · 6:00–7:45",
+ "linea1": "HYPER · S19 · LUN 10 may",
+ "linea2": "Chest + Tricep · 6:00–7:45",
  "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
- "linea4": "1,900 kcal · P 185 · 💧 3.8 L",
+ "linea4": "2,300 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

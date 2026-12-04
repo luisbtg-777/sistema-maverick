@@ -1,50 +1,45 @@
 {
  "fecha": "2027-08-09",
  "dia": "lun 9 ago",
- "fase": "PEAK WEEK",
- "semana": 38,
- "rutina": "🏆 Pump 20-30' · 30-60' antes de las fotos · 7:00–7:25",
- "cafe": "6:15",
+ "estado": "plan",
+ "fase": "DEF",
+ "semana": 32,
+ "rutina": "Chest · 6:00–7:45",
+ "cafe": "5:15",
  "pre": null,
  "ventana": {
-  "abre": "6:00",
-  "cierra": "18:00",
-  "tipo": "12 h"
+  "abre": "8:30",
+  "cierra": "16:00",
+  "tipo": "16:8"
  },
  "comidas": [
   {
    "nombre": "C1",
-   "hora": "6:00",
-   "kcal": 328,
-   "p": 30
+   "hora": "8:30",
+   "kcal": 757,
+   "p": 65
   },
   {
    "nombre": "C2",
-   "hora": "9:30",
-   "kcal": 506,
-   "p": 62
+   "hora": "12:00",
+   "kcal": 748,
+   "p": 59
   },
   {
    "nombre": "C3",
-   "hora": "13:00",
-   "kcal": 376,
-   "p": 41
-  },
-  {
-   "nombre": "C4",
-   "hora": "16:30",
-   "kcal": 361,
-   "p": 51
+   "hora": "15:30",
+   "kcal": 690,
+   "p": 60
   }
  ],
- "kcal": 1560,
+ "kcal": 2195,
  "p": 185,
- "c": 115,
- "g": 40,
- "agua_l": 3,
- "linea1": "PEAK WEEK · S38 · LUN 9 ago",
- "linea2": "🏆 Pump 20-30' · 30-60' antes de las fotos · 7:00–7:25",
- "linea3": "☕ 6:15 · 🍳 6:00 · 🍖 9:30 · 🐟 13:00 · 🍽️ 16:30 · 🔒 18:00",
- "linea4": "1,560 kcal · P 185 · 💧 3 L",
+ "c": 240,
+ "g": 55,
+ "agua_l": 3.8,
+ "linea1": "DEF · S32 · LUN 9 ago",
+ "linea2": "Chest · 6:00–7:45",
+ "linea3": "☕ 5:15 · 🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
+ "linea4": "2,195 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

@@ -1,50 +1,51 @@
 {
  "fecha": "2028-06-19",
  "dia": "lun 19 jun",
- "fase": "MINI PEAK",
- "semana": null,
- "rutina": "🏆 Pump 20-30' · 30-60' antes de las fotos · 7:00–7:25",
- "cafe": "6:15",
- "pre": null,
+ "estado": "plan",
+ "fase": "MINI-CORTE",
+ "semana": 1,
+ "rutina": "Chest · 6:00–7:45",
+ "cafe": "5:15",
+ "pre": "5:30",
  "ventana": {
-  "abre": "6:00",
-  "cierra": "18:00",
-  "tipo": "12 h"
+  "abre": "5:30",
+  "cierra": "16:00",
+  "tipo": "13.5:10.5"
  },
  "comidas": [
   {
+   "nombre": "Pre",
+   "hora": "5:30",
+   "kcal": 123,
+   "p": 27
+  },
+  {
    "nombre": "C1",
-   "hora": "6:00",
-   "kcal": 380,
-   "p": 31
+   "hora": "8:30",
+   "kcal": 788,
+   "p": 44
   },
   {
    "nombre": "C2",
-   "hora": "9:30",
-   "kcal": 537,
-   "p": 63
+   "hora": "12:00",
+   "kcal": 659,
+   "p": 52
   },
   {
    "nombre": "C3",
-   "hora": "13:00",
-   "kcal": 402,
-   "p": 42
-  },
-  {
-   "nombre": "C4",
-   "hora": "16:30",
-   "kcal": 361,
-   "p": 51
+   "hora": "15:30",
+   "kcal": 815,
+   "p": 63
   }
  ],
- "kcal": 1656,
+ "kcal": 2400,
  "p": 185,
- "c": 139,
- "g": 40,
- "agua_l": 3,
- "linea1": "MINI PEAK · LUN 19 jun",
- "linea2": "🏆 Pump 20-30' · 30-60' antes de las fotos · 7:00–7:25",
- "linea3": "☕ 6:15 · 🍳 6:00 · 🍖 9:30 · 🐟 13:00 · 🍽️ 16:30 · 🔒 18:00",
- "linea4": "1,656 kcal · P 185 · 💧 3 L",
+ "c": 280,
+ "g": 60,
+ "agua_l": 3.8,
+ "linea1": "MINI-CORTE · S1 · LUN 19 jun",
+ "linea2": "Chest · 6:00–7:45",
+ "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
+ "linea4": "2,400 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

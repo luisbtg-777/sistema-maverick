@@ -1,44 +1,51 @@
 {
  "fecha": "2028-06-21",
  "dia": "mié 21 jun",
- "fase": "PUENTE",
- "semana": null,
- "rutina": "Full-body ligera (opcional) · 7:00–7:40 (opcional)",
- "cafe": null,
- "pre": null,
+ "estado": "plan",
+ "fase": "MINI-CORTE",
+ "semana": 1,
+ "rutina": "Leg + Glute · 6:00–7:45",
+ "cafe": "5:15",
+ "pre": "5:30",
  "ventana": {
-  "abre": "8:30",
+  "abre": "5:30",
   "cierra": "16:00",
-  "tipo": "16:8"
+  "tipo": "13.5:10.5"
  },
  "comidas": [
   {
+   "nombre": "Pre",
+   "hora": "5:30",
+   "kcal": 123,
+   "p": 27
+  },
+  {
    "nombre": "C1",
    "hora": "8:30",
-   "kcal": 847,
-   "p": 70
+   "kcal": 788,
+   "p": 44
   },
   {
    "nombre": "C2",
    "hora": "12:00",
-   "kcal": 615,
-   "p": 51
+   "kcal": 659,
+   "p": 52
   },
   {
    "nombre": "C3",
    "hora": "15:30",
-   "kcal": 765,
-   "p": 62
+   "kcal": 815,
+   "p": 63
   }
  ],
- "kcal": 2250,
+ "kcal": 2400,
  "p": 185,
- "c": 242,
+ "c": 280,
  "g": 60,
  "agua_l": 3.8,
- "linea1": "PUENTE · MIÉ 21 jun",
- "linea2": "Full-body ligera (opcional) · 7:00–7:40 (opcional)",
- "linea3": "🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
- "linea4": "2,250 kcal · P 185 · 💧 3.8 L",
+ "linea1": "MINI-CORTE · S1 · MIÉ 21 jun",
+ "linea2": "Leg + Glute · 6:00–7:45",
+ "linea3": "☕ 5:15 · 🥤 5:30 · 🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
+ "linea4": "2,400 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }

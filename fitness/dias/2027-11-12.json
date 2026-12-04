@@ -1,10 +1,11 @@
 {
  "fecha": "2027-11-12",
  "dia": "vie 12 nov",
- "fase": "PUENTE",
- "semana": null,
- "rutina": "Full-body ligera (opcional) · 7:00–7:40 (opcional)",
- "cafe": null,
+ "estado": "plan",
+ "fase": "CORTE FINAL",
+ "semana": 6,
+ "rutina": "Arm · 6:00–7:45",
+ "cafe": "5:15",
  "pre": null,
  "ventana": {
   "abre": "8:30",
@@ -15,30 +16,30 @@
   {
    "nombre": "C1",
    "hora": "8:30",
-   "kcal": 599,
-   "p": 62
+   "kcal": 561,
+   "p": 61
   },
   {
    "nombre": "C2",
    "hora": "12:00",
-   "kcal": 645,
+   "kcal": 620,
    "p": 61
   },
   {
    "nombre": "C3",
    "hora": "15:30",
-   "kcal": 682,
+   "kcal": 664,
    "p": 64
   }
  ],
- "kcal": 1960,
+ "kcal": 1835,
  "p": 185,
- "c": 170,
- "g": 60,
+ "c": 150,
+ "g": 55,
  "agua_l": 3.8,
- "linea1": "PUENTE · VIE 12 nov",
- "linea2": "Full-body ligera (opcional) · 7:00–7:40 (opcional)",
- "linea3": "🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
- "linea4": "1,960 kcal · P 185 · 💧 3.8 L",
+ "linea1": "CORTE FINAL · S6 · VIE 12 nov",
+ "linea2": "Arm · 6:00–7:45",
+ "linea3": "☕ 5:15 · 🍳 8:30 · 🍖 12:00 · 🐟 15:30 · 🔒 16:00",
+ "linea4": "1,835 kcal · P 185 · 💧 3.8 L",
  "app": "https://luisbtg-777.github.io/sistema-maverick/fitness-mv.html"
 }
