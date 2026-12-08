@@ -3645,8 +3645,10 @@ const Sync = {
     return Promise.race([fetch(url, opts), cut]).then(r => { clearTimeout(t); return r; }, e => { clearTimeout(t); throw e; });
   },
   _h(c, x) { return Object.assign({ apikey: c.key, Authorization: 'Bearer ' + c.key, 'Content-Type': 'application/json' }, x || {}); },
+  offline() { return typeof navigator !== 'undefined' && navigator.onLine === false; },   // v8.32: sin red no se intenta (iOS avisa «modo avión» ante cualquier pedido)
   pull() {
     const c = this.cfg(); if (!c) return Promise.resolve({ ok: false, msg: 'sin configurar' });
+    if (this.offline()) { this._pullPend = true; this.msg = 'sin señal (se reintenta)'; return Promise.resolve({ ok: false, offline: true, msg: this.msg }); }
     return this._fetch(c.url + '/rest/v1/mv_sync?id=eq.' + encodeURIComponent(c.id) + '&select=data,ts', { headers: this._h(c) })
       .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(rows => {
@@ -3664,6 +3666,7 @@ const Sync = {
   },
   push() {
     const c = this.cfg(); if (!c) return Promise.resolve({ ok: false, msg: 'sin configurar' });
+    if (this.offline()) { this._pushPend = true; this.msg = 'sin subir (se reintenta): sin señal'; return Promise.resolve({ ok: false, offline: true, msg: this.msg }); }
     if (this._busy) return Promise.resolve({ ok: true, queued: true }); this._busy = true;
     const body = [{ id: c.id, data: { mv3_state: JSON.stringify(Store.U), app: 'FitnessMV v3' }, ts: Date.now() }];
     return this._fetch(c.url + '/rest/v1/mv_sync', { method: 'POST', headers: this._h(c, { Prefer: 'resolution=merge-duplicates,return=minimal' }), body: JSON.stringify(body) })
@@ -3675,7 +3678,8 @@ const Sync = {
   lastAgeDays() { const t = parseInt(lsGet('__nubeUlt') || '0', 10) || 0; const b = Store.U && Store.U.sync.last_backup ? Date.parse(Store.U.sync.last_backup) : 0; const m = Math.max(t, b); return m ? (Date.now() - m) / 864e5 : Infinity; }
 };
 try { window.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && Sync.active()) Sync.push(); }); } catch (e) {}
-try { window.addEventListener('online', () => { if (Sync.active()) Sync.push(); }); } catch (e) {}   // v8.28: sin señal falla en silencio; al volver la señal sube lo pendiente
+try { window.addEventListener('online', () => { if (!Sync.active()) return; const pp = Sync._pullPend; Sync._pullPend = false; Sync._pushPend = false;
+  (pp ? Sync.pull() : Promise.resolve()).then(() => Sync.push()); }); } catch (e) {}   // v8.28: sin señal falla en silencio; al volver la señal sube lo pendiente
 
 root.MVStore = { Store, Photos, Sync, IDB, migrate, mergeState, snapshotOld, defaultState, matchExercise, isoOf, todayISO, lsGet, lsSet, lsDel };
 })(window);
@@ -8333,6 +8337,10 @@ const V8 = (() => {
     VID.playing = nm; const v = video(nm); VID.live = true; if (!VID.swapAt) VID.swapAt = performance.now() + 16000;
     if (!VID.started) { try { v.currentTime = 0; } catch (e) {} }
     const p = v.play(); if (p && p.then) p.then(() => { VID.started = true; VID.dirty = true; kick(); }).catch(e => { if (e && e.name === 'AbortError') return;   /* fix5: un play() cortado por nuestro propio pause() (cambio de bucle, salir de Hoy) no es un fallo */
+      if (e && e.name === 'NotAllowedError') {   /* v8.32 · iOS sin gesto (arranque en frío, bajo consumo): queda la fija y se reintenta al primer toque */
+        pauseResp(); kick(); if (VID.gestureWait) return; VID.gestureWait = true;
+        const retry = () => { ['pointerdown', 'touchstart', 'keydown'].forEach(n => document.removeEventListener(n, retry, true)); VID.gestureWait = false; if (App.screen === 'hoy' && !document.hidden) startVideo(); };
+        ['pointerdown', 'touchstart', 'keydown'].forEach(n => document.addEventListener(n, retry, { capture: true, passive: true })); return; }
       if (!VID.turning) { VID.ok = false; stopVideo(); kick(); } });   /* p. ej. bajo consumo de iOS */
     else VID.started = true;
     if (!VID.giroPre) { VID.giroPre = setTimeout(() => { if (allowVideo()) { video('giro'); video('giro_r'); video('resp_b'); } }, 2500); }   // el giro se precarga (pausado en su cuadro 0)
@@ -9490,13 +9498,24 @@ V8.install();
 /* v8.28 · offline: service worker (fitness-sw.js, junto a fitness-mv.html). Solo en la app publicada (http/https y fitness-mv.html / fitness-mv-v8.html);
    se registra 1.5 s después de cargar para no competir con el primer cuadro. Cualquier falla es silenciosa: la app sigue igual.
    v8.29 · registration.update() al registrar y al volver a la app (máx. 1 vez cada 6 h) · si hay versión nueva esperando: tarjeta «Nueva versión · Actualizar» con ✕
-   («Actualizar» → skipWaiting → recarga) · navigator.storage.persist() una vez, en silencio (solo si aún no es persistente). Sin llaves nuevas de guardado. */
+   («Actualizar» → skipWaiting → recarga) · navigator.storage.persist() una vez, en silencio (solo si aún no es persistente). Sin llaves nuevas de guardado.
+   v8.32 · sin red: cero pedidos (ver off()) · precarga del reposo de Hoy al tener SW y red ({t:'warm'}). */
 (function () {
   try {
     if (!('serviceWorker' in navigator) || !/^https?:$/.test(location.protocol) || !/\/fitness-mv(-v8)?\.html$/.test(location.pathname)) return;
     const SW = navigator.serviceWorker, H6 = 6 * 3600e3;   // sin llaves nuevas en localStorage: el tope de 6 h vive en memoria (cada arranque en frío revisa igual)
     let reg = null, reloading = false, shown = false, dismissed = false, last = 0, rescue = false, lastC = 0, pendC = false, seenAway = false, armed = false, wasOn = false, armHoy = () => {};
-    const upd = force => { if (!reg || (!force && Date.now() - last < H6)) return; last = Date.now(); try { reg.update().catch(() => {}); } catch (e) {} };
+    /* v8.32 · sin red no se intenta nada (iOS muestra «Desactiva el modo avión…» ante cualquier pedido): ni update(), ni register(), ni precarga;
+       todo queda pendiente para el evento 'online'. La app avisa al SW su estado de red ({t:'net'}) para que tampoco él lo intente. */
+    const off = () => navigator.onLine === false;
+    let pendU = false;
+    const upd = force => { if (!reg || (!force && Date.now() - last < H6)) return; if (off()) { pendU = true; return; } last = Date.now(); try { reg.update().catch(() => {}); } catch (e) {} };
+    const tell = m => { try { const c = SW.controller; if (c) c.postMessage(m); } catch (e) {} };
+    const net = () => tell({ t: 'net', on: !off() });
+    const warm = () => { if (off()) return; SW.ready.then(r => { if (r.active && !off()) r.active.postMessage({ t: 'warm' }); }).catch(() => {}); };   // precarga del reposo de Hoy
+    net(); SW.addEventListener('controllerchange', net);
+    window.addEventListener('offline', net);
+    window.addEventListener('online', () => { net(); if (!reg) { regist(); return; } if (pendU) { pendU = false; upd(true); } warm(); });
     /* v8.30: la tarjeta se decide 1.2 s después de que el SW nuevo queda «installed»: el SW de rescate avisa {t:'rescue'} y se activa solo
        (sin quedar en espera), así que con él nunca sale «Nueva versión» */
     const card = () => { setTimeout(card0, 1200); };
@@ -9521,10 +9540,12 @@ V8.install();
     const use = r => { if (!r || reg === r) return; reg = r; upd(true); pendC = false; if (r.waiting) card(); watch(r.installing); r.addEventListener('updatefound', () => watch(r.installing)); };
     /* Chrome deja colgado register() de un SW ya instalado mientras corre el video de Hoy (la actualización tras navegar espera a que el SW quede ocioso);
        por eso primero se toma el registro existente (getRegistration no hace fila) y se le pide update() directo. */
-    const go = () => { armHoy();   // la app ya arrancó (load + 1.5 s): desde aquí cuenta «salir de Hoy»
-      SW.getRegistration('./fitness-mv').then(use).catch(() => {});
+    let didReg = false;
+    const regist = () => { if (didReg || off()) return; didReg = true;   // register() pide fitness-sw.js a la red: solo con señal
       SW.register('fitness-sw.js', { scope: './fitness-mv' }).then(use).catch(() => {});
-      SW.ready.then(r => { if (r.active) r.active.postMessage({ t: 'page', u: location.href.split(/[?#]/)[0] }); }).catch(() => {}); };
+      SW.ready.then(r => { if (r.active) r.active.postMessage({ t: 'page', u: location.href.split(/[?#]/)[0] }); warm(); }).catch(() => {}); };
+    const go = () => { armHoy();   // la app ya arrancó (load + 1.5 s): desde aquí cuenta «salir de Hoy»
+      net(); SW.getRegistration('./fitness-mv').then(use).catch(() => {}); regist(); };
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { upd(false); card(); } });
     try { const st = navigator.storage; if (st && st.persist) (st.persisted ? st.persisted() : Promise.resolve(false)).then(p => p || st.persist()).catch(() => {}); } catch (e) {}   // una vez: si ya es persistente no se vuelve a pedir
     if (document.readyState === 'complete') setTimeout(go, 1500); else window.addEventListener('load', () => setTimeout(go, 1500), { once: true });

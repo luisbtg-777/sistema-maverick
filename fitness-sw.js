@@ -1,4 +1,8 @@
-/* Fitness MV · service worker (v8.31)
+/* Fitness MV · service worker (v8.32)
+   v8.32 · SIN RED NO SE INTENTA NADA (iOS muestra «Desactiva el modo avión…» ante cualquier pedido fallido): online() = navigator.onLine del SW
+   y el aviso {t:'net'} de la app; sin red, la revisión del HTML, los pedidos de media sin caché y el precargado se saltan sin tocar la red.
+   v8.32 · PRECARGA del reposo de Hoy ({t:'warm'} de la app, solo con red, uno tras otro): resp2, resp_b, giro, giro_r, resp1 y las fijas ×2,
+   para que la 1.ª visita con red ya deje la figura en movimiento sin conexión.
    Para que la app abra sin wifi (iPhone, ícono de inicio) y cargue rápido con datos móviles.
    · fitness-mv.html y fitness-mv-v8.html → stale-while-revalidate: abre al instante desde la caché y revisa en segundo plano (ETag → 304 si no cambió).
    · manifest e íconos → cache-first (precacheados al instalar).
@@ -8,7 +12,7 @@
    · Todo lo de otro origen (Supabase) y todo lo que no es GET pasa directo a la red: nunca se guarda.
    · Versión nueva: se instala y ESPERA; la app muestra «Nueva versión · Actualizar» y al tocarlo manda {t:'skip'} → skipWaiting → recarga.
    Cachés versionadas: al activar se borran las «fmv-*» viejas. MEDIA sube de número solo si cambian los archivos de fitness/v8. */
-const VERSION = 'v8.31';
+const VERSION = 'v8.32';
 const SHELL = 'fmv-shell-' + VERSION;
 const MEDIA = 'fmv-media-1';
 const BASE = new URL('./', self.location).href;
@@ -17,6 +21,10 @@ const PRECACHE = ['fitness-mv.html', 'fitness-mv.webmanifest',
 const PAGE_RE = /^fitness-mv(-v8)?\.html$/;
 const rel = u => (u.startsWith(BASE) ? u.slice(BASE.length) : null);
 const clean = u => u.split('#')[0].split('?')[0];
+const WARM = ['resp2.mp4', 'resp_b.mp4', 'giro.mp4', 'giro_r.mp4', 'resp1.mp4', 'av_f2x.webp', 'av_b2x.webp'].map(f => BASE + 'fitness/v8/' + f);
+let netOff = false;   // aviso de la app (eventos online/offline de la página)
+const online = () => !netOff && self.navigator.onLine !== false;
+const NONET = () => new Response(null, { status: 503, statusText: 'offline' });   // sin red y sin caché: se contesta sin intentar la red
 const okBasic = res => res && res.ok && res.status === 200 && res.type === 'basic';
 
 self.addEventListener('install', e => {
@@ -32,9 +40,11 @@ self.addEventListener('activate', e => {
 self.addEventListener('message', e => {
   const d = e.data || {};
   if (d.t === 'skip') { self.skipWaiting(); return; }   // «Actualizar» en la app
+  if (d.t === 'net') { netOff = d.on === false; return; }
+  if (d.t === 'warm') { if (online()) e.waitUntil(warm()); return; }
   if (d.t !== 'page' || typeof d.u !== 'string') return;  // la página avisa su URL (p. ej. la vista previa) para tenerla sin conexión
   const k = clean(d.u), r = rel(k); if (!r || !PAGE_RE.test(r)) return;
-  e.waitUntil(caches.open(SHELL).then(c => c.match(k).then(hit => hit || fetch(k).then(res => { if (okBasic(res)) return c.put(k, res); }))).catch(() => {}));
+  e.waitUntil(caches.open(SHELL).then(c => c.match(k).then(hit => hit || (online() ? fetch(k).then(res => { if (okBasic(res)) return c.put(k, res); }) : null))).catch(() => {}));
 });
 
 self.addEventListener('fetch', e => {
@@ -60,7 +70,8 @@ const OFFLINE = '<!DOCTYPE html><html lang="es-MX"><head><meta charset="utf-8"><
 /* HTML: stale-while-revalidate */
 function page(e, k) {
   return caches.open(SHELL).then(c => c.match(k).then(hit => {
-    const net = fetch(k, { cache: 'no-cache', credentials: 'same-origin' }).then(res => {
+    const off = () => new Response(OFFLINE, { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
+    const net = () => fetch(k, { cache: 'no-cache', credentials: 'same-origin' }).then(res => {
       if (okBasic(res)) {
         const et = res.headers.get('etag'), lm = res.headers.get('last-modified');
         const same = hit && ((et && hit.headers.get('etag') === et) || (!et && lm && hit.headers.get('last-modified') === lm));
@@ -68,14 +79,16 @@ function page(e, k) {
       }
       return res;   // no ok (404…): tal cual, sin guardar
     });
-    if (hit) { e.waitUntil(net.catch(() => {})); return hit; }
-    return net.catch(() => new Response(OFFLINE, { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } }));
+    if (hit) {   // v8.32: la revisión espera 1.5 s (llega el aviso de red de la app) y sin red no se hace
+      e.waitUntil(new Promise(r => setTimeout(r, 1500)).then(() => online() ? net().catch(() => {}) : null)); return hit; }
+    if (!online()) return off();
+    return net().catch(off);
   }));
 }
 
 /* manifest e íconos: cache-first */
 function shell(k) {
-  return caches.open(SHELL).then(c => c.match(k).then(hit => hit || fetch(k).then(res => { if (okBasic(res)) c.put(k, res.clone()).catch(() => {}); return res; })));
+  return caches.open(SHELL).then(c => c.match(k).then(hit => hit || (!online() ? NONET() : fetch(k).then(res => { if (okBasic(res)) c.put(k, res.clone()).catch(() => {}); return res; }))));
 }
 
 /* videos e imágenes del avatar */
@@ -84,7 +97,7 @@ function full(k) {   // descarga completa en segundo plano → caché (solo 200 
   if (inflight.has(k)) return inflight.get(k);
   const p = fetch(k, { credentials: 'same-origin', cache: 'no-store' }).then(res => {
     if (!okBasic(res)) return null;
-    const type = res.headers.get('content-type') || '';
+    const type = res.headers.get('content-type') || TYPES[(k.split('.').pop() || '').toLowerCase()] || '';
     return res.blob().then(b => caches.open(MEDIA).then(c => c.put(k, new Response(b, { headers: { 'Content-Type': type, 'Content-Length': String(b.size) } }))).then(() => cached(k)));
   }).catch(() => null);
   const q = p.finally(() => inflight.delete(k)); inflight.set(k, q); return q;
@@ -120,11 +133,16 @@ function miss(e, k) {
 /* aviso a la app: un archivo del avatar quedó en caché (la app vuelve a pedir update(): Chrome lo deja en fila mientras el video baja) */
 function cached(k) { return self.clients.matchAll({ type: 'window' }).then(cs => cs.forEach(c => { try { c.postMessage({ t: 'cached', u: k }); } catch (x) {} })).catch(() => {}); }
 function media(e, k) {
-  return caches.open(MEDIA).then(c => c.match(k)).then(hit => hit ? fromCache(e.request, hit) : miss(e, k));
+  return caches.open(MEDIA).then(c => c.match(k)).then(hit => hit ? fromCache(e.request, hit) : !online() ? NONET() : miss(e, k));
 }
+/* precarga del reposo de Hoy: uno tras otro (sin competir con lo que se ve), solo lo que falta, y se detiene si se va la red */
+function warm() {
+  return caches.open(MEDIA).then(c => WARM.reduce((p, k) => p.then(() => online() ? c.match(k).then(hit => hit ? null : full(k)) : null), Promise.resolve())).catch(() => {});
+}
+const TYPES = { mp4: 'video/mp4', webp: 'image/webp', png: 'image/png' };
 function fromCache(req, hit) {
     return hit.blob().then(b => {
-      const type = hit.headers.get('content-type') || '', range = req.headers.get('range'), size = b.size;
+      const type = hit.headers.get('content-type') || TYPES[(req.url.split('?')[0].split('.').pop() || '').toLowerCase()] || 'application/octet-stream', range = req.headers.get('range'), size = b.size;
       if (!range) return new Response(b, { status: 200, headers: { 'Content-Type': type, 'Content-Length': String(size), 'Accept-Ranges': 'bytes' } });
       const m = /^bytes=(\d*)-(\d*)$/.exec(range.trim());
       let a, z;
